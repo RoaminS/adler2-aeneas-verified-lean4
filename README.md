@@ -1,5 +1,7 @@
 # Adler-32 from Rust MIR to Lean
 
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25813923.svg)](https://doi.org/10.5281/zenodo.25813923)
+
 The input is [oyvindln/adler2 2.0.1](https://github.com/oyvindln/adler2/tree/89a031a0f42eeff31c70dc598b398cbf31f1680f)
 at commit `89a031a0f42eeff31c70dc598b398cbf31f1680f`, built without default features.
 This configuration uses `no_std`, forbids unsafe code and needs no external dependency.
