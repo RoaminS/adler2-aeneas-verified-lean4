@@ -1,0 +1,57 @@
+{
+  "title": "Formal Verification of Unmodified Rust `adler2` v2.0.1 via Charon and Aeneas in Lean 4",
+  "upload_type": "software",
+  "description": "End-to-end formal verification in Lean 4 (v4.38.0-rc2, Aeneas f06cd91e, Mathlib 3b556f81) of the unmodified production Rust crate oyvindln/adler2 v2.0.1 (#![forbid(unsafe_code)], #![no_std], zero dependencies, commit 89a031a0), extracted automatically from rustc MIR via Charon nightly-2026.12.30 and Aeneas with zero manual AST translation. Certifies five sealed theorems with zero sorry, zero warnings, and standard axioms only: total panic- and overflow-freedom plus exact RFC 1950 equivalence of the 4-lane vectorized U32X4 Adler32.compute routine, end-to-end adler32_slice correctness, streaming chunk-split and checksum/from_checksum resumption homomorphism, exact sharpness of the NMAX=5552 deferred-modulo bound (margin 277,095 below u32::MAX; 5,553 overflows), and the Wikipedia RFC vector plus four BugInjection refutations paired with native rustc debug/release differential tests (1,024 vectors per profile and a 44,424-byte NMAX=5553 debug-panic / release-corruption witness).",
+  "creators": [
+    {
+      "name": "Kocupyr, Romain",
+      "orcid": "0009-0004-3798-8232"
+    }
+  ],
+  "license": "Apache-2.0",
+  "access_right": "open",
+  "keywords": [
+    "Lean 4",
+    "Aeneas",
+    "Charon",
+    "Rust verification",
+    "adler2",
+    "RFC 1950",
+    "Adler-32",
+    "formal verification",
+    "bug injection"
+  ],
+  "version": "v1.0.0",
+  "related_identifiers": [
+    {
+      "scheme": "url",
+      "identifier": "https://github.com/oyvindln/adler2/tree/89a031a0f42eeff31c70dc598b398cbf31f1680f",
+      "relation": "documents",
+      "resource_type": "software"
+    },
+    {
+      "scheme": "url",
+      "identifier": "https://github.com/AeneasVerif/aeneas/tree/f06cd91e15348b9f52dd41a932ba96f5c3cfbb95",
+      "relation": "requires",
+      "resource_type": "software"
+    },
+    {
+      "scheme": "url",
+      "identifier": "https://github.com/AeneasVerif/charon",
+      "relation": "references",
+      "resource_type": "software"
+    },
+    {
+      "scheme": "url",
+      "identifier": "https://github.com/RoaminS/adler2-asm-verify-aarch64-lean4",
+      "relation": "isSupplementedBy",
+      "resource_type": "software"
+    },
+    {
+      "scheme": "url",
+      "identifier": "https://datatracker.ietf.org/doc/html/rfc1950",
+      "relation": "cites",
+      "resource_type": "publication-technicalnote"
+    }
+  ]
+}

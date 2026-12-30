@@ -1,0 +1,41 @@
+{
+  "ok": true,
+  "lean_toolchain": "leanprover/lean4:v4.38.0-rc2",
+  "lake_build_rc": 0,
+  "audit_check_rc": 0,
+  "forbidden_hits": [],
+  "bad_axioms": {},
+  "axioms_by_theorem": {
+    "VcAdler2Aeneas.vc05_compute_total_and_rfc1950_equiv": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "VcAdler2Aeneas.vc05_adler32_slice_eq_rfc1950": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "VcAdler2Aeneas.vc05_streaming_and_resume_homomorphism": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "VcAdler2Aeneas.vc05_nmax_5552_sharp_overflow_threshold": [
+      "propext"
+    ],
+    "VcAdler2Aeneas.vc05_bug_injection_and_wiki_cert": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ]
+  },
+  "elapsed_seconds": 134.8,
+  "upstream_crate": "oyvindln/adler2 v2.0.1 (89a031a0f42eeff31c70dc598b398cbf31f1680f)",
+  "charon_release": "nightly-2026.12.30",
+  "aeneas_rev": "f06cd91e15348b9f52dd41a932ba96f5c3cfbb95",
+  "mathlib_rev": "3b556f815b813d7d43e156c4ffc2c07abb413ce0",
+  "proof_warnings": 0,
+  "differential_vectors_per_profile": 1024,
+  "mutants_caught": 4
+}
